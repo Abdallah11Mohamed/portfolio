@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Game Sphere</title>
+
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+
+  <body>
+    <aside class="sidebar">
+      <h2 class="brand">🎮 Game Sphere</h2>
+
+      <ul class="categories" id="categoryMenu">
+        <li data-type="mmorpg" class="active">MMORPG</li>
+        <li data-type="shooter">Shooter</li>
+        <li data-type="sailing">Sailing</li>
+        <li data-type="permadeath">Permadeath</li>
+        <li data-type="superhero">Superhero</li>
+        <li data-type="pixel">Pixel</li>
+      </ul>
+    </aside>
+
+    <main>
+      <header class="top-header">
+        <h1>Discover Free Games</h1>
+        <p>Browse and explore games in various categories.</p>
+      </header>
+
+      <section class="games-grid" id="gamesList"></section>
+    </main>
+
+    <!-- Details Panel -->
+    <section class="details-panel" id="detailsPanel">
+      <button class="close-btn" id="closePanel">✖</button>
+      <div id="detailsContent"></div>
+    </section>
+
+    <div class="loader hidden" id="loader"></div>
+
+    <script src="./js/app.js" type="module"></script>
+  </body>
+</html>

@@ -1,0 +1,101 @@
+body {
+  margin: 0;
+  background: #181818;
+  color: #eee;
+  font-family: Arial, sans-serif;
+  display: flex;
+}
+
+.sidebar {
+  width: 230px;
+  background: #202020;
+  height: 100vh;
+  padding: 20px;
+  position: fixed;
+}
+
+.brand {
+  font-size: 22px;
+  margin-bottom: 20px;
+}
+
+.categories li {
+  list-style: none;
+  padding: 10px 15px;
+  margin-bottom: 10px;
+  background: #333;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.categories li:hover,
+.categories .active {
+  background: #6d5dfc;
+}
+
+main {
+  margin-left: 240px;
+  padding: 30px;
+  width: 100%;
+}
+
+.top-header {
+  margin-bottom: 30px;
+}
+
+.games-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 20px;
+}
+
+.game-card {
+  background: #262626;
+  padding: 15px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+.game-card:hover {
+  transform: scale(1.03);
+}
+.game-card img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.details-panel {
+  position: fixed;
+  right: -500px;
+  top: 0;
+  width: 400px;
+  height: 100vh;
+  background: #1e1e1e;
+  padding: 25px;
+  transition: 0.4s ease;
+  overflow-y: auto;
+}
+
+.details-panel.show {
+  right: 0;
+}
+
+.close-btn {
+  background: none;
+  border: none;
+  color: #fff;
+  font-size: 22px;
+  float: right;
+  cursor: pointer;
+}
+
+.loader {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.4);
+  backdrop-filter: blur(4px);
+}
+.hidden {
+  display: none;
+}
